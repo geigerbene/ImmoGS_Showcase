@@ -44,7 +44,7 @@ public class Button_General : MonoBehaviour
         if (!isPressed)
         {
             // When the button is pressed, it should also move
-            button.transform.localPosition = new Vector3(0, 0, position_buttonPressed);
+            button.transform.localPosition = new Vector3(0, position_buttonPressed, 0);
             // GameObjectA = user 
             user = other.gameObject;
             // Invoke functions allow you to schedule method calls to occur at a later time. An invoke function "onPress" is created.
@@ -66,7 +66,7 @@ public class Button_General : MonoBehaviour
         if (other.gameObject == user)
         {
             // When the button is released from pressing, it moves to its initial position
-            button.transform.localPosition = new Vector3(0, 0, position_buttonReleased);
+            button.transform.localPosition = new Vector3(0, position_buttonReleased, 0);
             // Invoke functions allow you to schedule method calls to occur at a later time. An invoke function "onRelease" is created.
             onRelease.Invoke();
             // Since the button is no longer pressed, set isPressed to false
