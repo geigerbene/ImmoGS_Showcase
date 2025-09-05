@@ -563,6 +563,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1102527125979316584, guid: 321a507bfc4bd664ebc96923b4e85c62, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1168435091769684865, guid: 321a507bfc4bd664ebc96923b4e85c62, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1334943274364037051, guid: 321a507bfc4bd664ebc96923b4e85c62, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3295304990865066697, guid: 321a507bfc4bd664ebc96923b4e85c62, type: 3}
       propertyPath: m_Enabled
       value: 0
@@ -686,6 +698,18 @@ PrefabInstance:
     - target: {fileID: 3295304992457338662, guid: 321a507bfc4bd664ebc96923b4e85c62, type: 3}
       propertyPath: m_TrackingStateInput.m_Action.m_Name
       value: Tracking State Input
+      objectReference: {fileID: 0}
+    - target: {fileID: 3439188248528055279, guid: 321a507bfc4bd664ebc96923b4e85c62, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5014071225542888801, guid: 321a507bfc4bd664ebc96923b4e85c62, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7603034406046514867, guid: 321a507bfc4bd664ebc96923b4e85c62, type: 3}
+      propertyPath: m_Enabled
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7763174322350074248, guid: 321a507bfc4bd664ebc96923b4e85c62, type: 3}
       propertyPath: m_System
